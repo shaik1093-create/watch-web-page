@@ -1,0 +1,11 @@
+.flex-all-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn{
+    cursor: pointer;
+    border: 2px solid white;
+    border-radius: 7px;
+    font-family: "Anton", sans-serif;
+}
